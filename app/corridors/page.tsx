@@ -17,7 +17,6 @@ export default function CorridorsPage() {
     <div>
       <HeroNavbar />
       <CorridorsHero />
-      <CheckCorridor />
       <CorridorsTable />
       <ReadyToMove
         title="Start sending across live global corridors"
