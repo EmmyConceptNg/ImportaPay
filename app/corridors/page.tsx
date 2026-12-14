@@ -3,7 +3,6 @@ import HeroNavbar from "../home/_components/HeroNavbar";
 import Footer from "../home/_components/Footer";
 import ReadyToMove from "../home/_components/ReadyToMove";
 import CorridorsHero from "./_components/CorridorsHero";
-import CheckCorridor from "./_components/CheckCorridor";
 import CorridorsTable from "./_components/CorridorsTable";
 
 export const metadata: Metadata = {
@@ -17,7 +16,6 @@ export default function CorridorsPage() {
     <div>
       <HeroNavbar />
       <CorridorsHero />
-      <CheckCorridor />
       <CorridorsTable />
       <ReadyToMove
         title="Start sending across live global corridors"
